@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlawl Bot - Advanced Discord Moderation & Fun Bot</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-robot"></i>
+                <span>Unlawl Bot</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#commands" class="nav-link">Commands</a>
+                <a href="#stats" class="nav-link">Stats</a>
+                <a href="#about" class="nav-link">About</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Alzym</span>
+                </h1>
+                <p class="hero-subtitle">The Ultimate Discord Moderation & Entertainment Bot</p>
+                <p class="hero-description">
+                    Advanced moderation tools, comprehensive user management, fun commands,
+                    and much more. Elevate your Discord server experience with our feature-rich bot Alzym.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" id="invite-btn">
+                        <i class="fab fa-discord"></i>
+                        Invite Bot
+                    </button>
+                    <button class="btn btn-secondary" id="view-commands-btn">
+                        <i class="fas fa-list"></i>
+                        View Commands
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="150000">0</span>
+                        <span class="stat-label">Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="2500">0</span>
+                        <span class="stat-label">Servers</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="200">0</span>
+                        <span class="stat-label">Commands</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="bot-preview">
+                    <div class="bot-avatar">
+                        <img src="https://images-ext-1.discordapp.net/external/lUiBc7SNX8wJKK64vLkYyFgSxMUKlGov3wdEafC_JI0/%3Fsize%3D1024/https/cdn.discordapp.com/avatars/1414902704190390332/ccf38e9665ecc15fa9d81c5ccd267b71.webp" alt="Unlawl Bot Avatar" />
+                    </div>
+                    <div class="bot-features">
+                        <div class="feature-tag">Moderation</div>
+                        <div class="feature-tag">Fun</div>
+                        <div class="feature-tag">Utility</div>
+                        <div class="feature-tag">Music</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Powerful Features</h2>
+                <p class="section-subtitle">Everything you need for the perfect Discord server</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Advanced Moderation</h3>
+                    <p class="feature-description">
+                        Complete moderation suite with intelligent user tracking, comprehensive note-taking system,
+                        automated warning management, and advanced case handling. Keep your server safe with
+                        real-time monitoring and instant response capabilities.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• Advanced User Notes System</span>
+                        <span>• Automated Warning Management</span>
+                        <span>• Case Management & Tracking</span>
+                        <span>• Appeal Processing System</span>
+                        <span>• Reputation & Trust System</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Community Management</h3>
+                    <p class="feature-description">
+                        Build stronger communities with advanced social features including dynamic family trees,
+                        romantic marriage systems, comprehensive user analytics, and interactive social commands
+                        that encourage member engagement and relationship building.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• Dynamic Family Tree System</span>
+                        <span>• Romantic Marriage Commands</span>
+                        <span>• Comprehensive User Analytics</span>
+                        <span>• Interactive Social Features</span>
+                        <span>• Member Engagement Tools</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="feature-title">Fun & Entertainment</h3>
+                    <p class="feature-description">
+                        Over 150 interactive entertainment commands including magic 8-ball predictions, virtual pet adoption,
+                        AFK status management, meme generation, games, and much more. Keep your members engaged
+                        with endless entertainment options and interactive experiences.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• 150+ Interactive Commands</span>
+                        <span>• Magic 8-Ball & Predictions</span>
+                        <span>• Virtual Pet Adoption System</span>
+                        <span>• Meme & Joke Generators</span>
+                        <span>• Mini-Games & Competitions</span>
+                        <span>• AFK & Status Management</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3 class="feature-title">Utility Tools</h3>
+                    <p class="feature-description">
+                        Powerful utility commands including real-time weather information, advanced calculator
+                        functions, interactive polls, customizable reminders, server information, user avatars,
+                        and essential server management tools for smooth operation.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• Real-Time Weather API</span>
+                        <span>• Advanced Calculator Engine</span>
+                        <span>• Interactive Poll System</span>
+                        <span>• Customizable Reminders</span>
+                        <span>• Server Management Tools</span>
+                        <span>• User Information Display</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-music"></i>
+                    </div>
+                    <h3 class="feature-title">Music System</h3>
+                    <p class="feature-description">
+                        High-quality music streaming with advanced playlist management, intelligent queue system,
+                        support for multiple audio sources, and seamless Discord integration. Perfect for
+                        background music, events, and community gatherings.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• High-Quality Audio Streaming</span>
+                        <span>• Advanced Playlist Management</span>
+                        <span>• Intelligent Queue System</span>
+                        <span>• Multiple Audio Sources</span>
+                        <span>• Discord Integration</span>
+                        <span>• Volume & Audio Controls</span>
+                    </div>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="feature-title">Analytics & Insights</h3>
+                    <p class="feature-description">
+                        Powerful analytics dashboard providing deep insights into server activity, member engagement,
+                        bot performance metrics, and community growth patterns. Track trends, monitor health,
+                        and make data-driven decisions for your server.
+                    </p>
+                    <div class="feature-highlights">
+                        <span>• Server Activity Monitoring</span>
+                        <span>• Member Engagement Analytics</span>
+                        <span>• Bot Performance Metrics</span>
+                        <span>• Community Growth Reports</span>
+                        <span>• Trend Analysis Tools</span>
+                        <span>• Custom Report Generation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Commands Section -->
+    <section id="commands" class="commands">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Command Categories</h2>
+                <p class="section-subtitle">Explore our extensive command library</p>
+            </div>
+            <div class="commands-container">
+                <div class="command-category">
+                    <div class="category-header">
+                        <i class="fas fa-shield-alt category-icon"></i>
+                        <h3>Moderation</h3>
+                    </div>
+                    <div class="command-list">
+                        <div class="command-item"><code>/notes view</code> - View user notes & warnings</div>
+                        <div class="command-item"><code>/warn @user</code> - Issue warnings to members</div>
+                        <div class="command-item"><code>/kick @user</code> - Remove members temporarily</div>
+                        <div class="command-item"><code>/ban @user</code> - Permanently ban members</div>
+                        <div class="command-item"><code>/mute @user</code> - Mute members in voice channels</div>
+                        <div class="command-item"><code>/clear 50</code> - Delete messages in bulk</div>
+                        <div class="command-item"><code>/lock</code> - Lock channels from members</div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <div class="category-header">
+                        <i class="fas fa-smile category-icon"></i>
+                        <h3>Fun & Games</h3>
+                    </div>
+                    <div class="command-list">
+                        <div class="command-item"><code>/8ball</code> - Ask the magic 8-ball questions</div>
+                        <div class="command-item"><code>/adopt</code> - Adopt virtual pets</div>
+                        <div class="command-item"><code>/afk</code> - Set AFK status with custom message</div>
+                        <div class="command-item"><code>/joke</code> - Get random jokes</div>
+                        <div class="command-item"><code>/meme</code> - Generate random memes</div>
+                        <div class="command-item"><code>/rps</code> - Play Rock Paper Scissors</div>
+                        <div class="command-item"><code>/coinflip</code> - Flip a coin</div>
+                        <div class="command-item"><code>/roll</code> - Roll dice</div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <div class="category-header">
+                        <i class="fas fa-heart category-icon"></i>
+                        <h3>Social</h3>
+                    </div>
+                    <div class="command-list">
+                        <div class="command-item"><code>/marry @user</code> - Propose marriage to another user</div>
+                        <div class="command-item"><code>/family</code> - View family tree relationships</div>
+                        <div class="command-item"><code>/profile</code> - View user profiles and stats</div>
+                        <div class="command-item"><code>/rep @user</code> - Give reputation to users</div>
+                        <div class="command-item"><code>/hug @user</code> - Send virtual hugs</div>
+                        <div class="command-item"><code>/kiss @user</code> - Send virtual kisses</div>
+                        <div class="command-item"><code>/ship @user1 @user2</code> - Calculate love compatibility</div>
+                    </div>
+                </div>
+
+                <div class="command-category">
+                    <div class="category-header">
+                        <i class="fas fa-tools category-icon"></i>
+                        <h3>Utility</h3>
+                    </div>
+                    <div class="command-list">
+                        <div class="command-item"><code>/weather</code> - Get current weather information</div>
+                        <div class="command-item"><code>/calc 2+2</code> - Advanced calculator functions</div>
+                        <div class="command-item"><code>/poll "Question?"</code> - Create interactive polls</div>
+                        <div class="command-item"><code>/remind 10m "Meeting"</code> - Set custom reminders</div>
+                        <div class="command-item"><code>/info</code> - Server and user information</div>
+                        <div class="command-item"><code>/avatar @user</code> - Display user avatars</div>
+                        <div class="command-item"><code>/ping</code> - Check bot latency</div>
+                        <div class="command-item"><code>/uptime</code> - Show bot uptime</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Bot Statistics</h2>
+                <p class="section-subtitle">Real-time performance metrics</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number" data-target="2500">0</h3>
+                        <p class="stat-label">Active Servers</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number" data-target="150000">0</h3>
+                        <p class="stat-label">Total Users</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number" data-target="5000000">0</h3>
+                        <p class="stat-label">Messages Processed</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 class="stat-number" data-target="99.9">0</h3>
+                        <p class="stat-label">Uptime %</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Alzym</h2>
+                    <p>
+                        Alzym is a comprehensive Discord bot designed to enhance your server
+                        experience with advanced moderation tools, fun commands, and utility features.
+                        Built with modern technology and extensive customization options.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-code"></i>
+                            <span>Modern JavaScript</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-database"></i>
+                            <span>JSON Database</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Secure & Reliable</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="code-preview">
+                        <div class="code-window">
+                            <div class="code-header">
+                                <div class="code-dots">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="code-content">
+                                <div class="code-line">// Advanced Moderation System</div>
+                                <div class="code-line">const modSystem = new ModerationPanel();</div>
+                                <div class="code-line">await modSystem.setupGuild(guildId);</div>
+                                <div class="code-line"></div>
+                                <div class="code-line">// User Notes Management</div>
+                                <div class="code-line">const notes = await UserNotesSystem.getNotes(userId);</div>
+                                <div class="code-line">const pinned = notes.filter(note => note.pinned);</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Alzym</span>
+                    </div>
+                    <p>The ultimate Discord bot for moderation and entertainment.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fas fa-globe"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#features">Moderation</a></li>
+                        <li><a href="#features">Fun Commands</a></li>
+                        <li><a href="#features">Music System</a></li>
+                        <li><a href="#features">Analytics</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support Server</a></li>
+                        <li><a href="#">Bug Reports</a></li>
+                        <li><a href="#">Feature Requests</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Alzym. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
